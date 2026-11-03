@@ -19,7 +19,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__changed_field
 #: model:ir.model.fields,field_description:ent_history_employee.field_department_history__changed_field
 msgid "Changed Field"
-msgstr ""
+msgstr "Champ modifié"
 
 #. module: ent_history_employee
 #: model:ir.model,name:ent_history_employee.model_hr_contract
@@ -37,7 +37,7 @@ msgstr "contract.history"
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_contract_history__updated_date
 msgid "Contract Updated Date"
-msgstr ""
+msgstr "Date de mise à jour du contrat"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__create_uid
@@ -45,7 +45,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__create_uid
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__create_date
@@ -53,7 +53,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__create_date
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__current_value
@@ -91,12 +91,12 @@ msgstr "department.history"
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__display_name
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_department_history__updated_date
 msgid "Display the date on which department or job position changed"
-msgstr ""
+msgstr "Affiche la date à laquelle le service ou le poste a changé"
 
 #. module: ent_history_employee
 #: model:ir.model,name:ent_history_employee.model_hr_employee
@@ -106,7 +106,7 @@ msgstr "Employé"
 #. module: ent_history_employee
 #: model_terms:ir.ui.view,arch_db:ent_history_employee.view_employee_form
 msgid "Employee History"
-msgstr ""
+msgstr "Historique de l’employé"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__employee_id
@@ -114,34 +114,34 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__employee_id
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__employee_id
 msgid "Employee Id"
-msgstr ""
+msgstr "ID de l’employé"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_department_history__employee_name
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__employee_name
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__employee_name
 msgid "Employee Name"
-msgstr ""
+msgstr "Nom de l’employé"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_contract_history__employee_id
 msgid "Employee of Contract History"
-msgstr ""
+msgstr "Employé de l’historique du contrat"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_department_history__employee_id
 msgid "Employee of Department History"
-msgstr ""
+msgstr "Employé de l’historique du service"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_salary_history__employee_id
 msgid "Employee of Salary History"
-msgstr ""
+msgstr "Employé de l’historique du salaire"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_timesheet_cost__employee_id
 msgid "Employee of the Timesheet Cost"
-msgstr ""
+msgstr "Employé du coût de feuille de temps"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__id
@@ -149,14 +149,14 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__id
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_history_employee
 #. odoo-python
 #: code:addons/ent_history_employee/models/hr_employee.py:0
 #: model_terms:ir.ui.view,arch_db:ent_history_employee.view_employee_form
 msgid "Job/Department History"
-msgstr ""
+msgstr "Historique du poste/service"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__write_uid
@@ -182,18 +182,18 @@ msgstr "Employee Name"
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_timesheet_cost__employee_name
 msgid "Name of Employee"
-msgstr ""
+msgstr "Nom de l’employé"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_contract_history__employee_name
 #: model:ir.model.fields,help:ent_history_employee.field_department_history__employee_name
 msgid "Name of the Employee"
-msgstr ""
+msgstr "Nom de l’employé"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_salary_history__employee_name
 msgid "Name of the employee"
-msgstr ""
+msgstr "Nom de l’employé"
 
 #. module: ent_history_employee
 #. odoo-python
@@ -206,7 +206,7 @@ msgstr "salary.history"
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_salary_history__updated_date
 msgid "Salary Updated Date"
-msgstr ""
+msgstr "Date de mise à jour du salaire"
 
 #. module: ent_history_employee
 #: model:ir.model,name:ent_history_employee.model_timesheet_cost
@@ -218,53 +218,53 @@ msgstr "timesheet.cost"
 #. odoo-python
 #: code:addons/ent_history_employee/models/hr_employee.py:0
 msgid "Timesheet Cost Details"
-msgstr ""
+msgstr "Détails du coût de feuille de temps"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_timesheet_cost__updated_date
 msgid "Updated Date of Time Sheet"
-msgstr ""
+msgstr "Date de mise à jour de la feuille de temps"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_contract_history__changed_field
 #: model:ir.model.fields,help:ent_history_employee.field_department_history__changed_field
 msgid "Updated Field's"
-msgstr ""
+msgstr "Champs mis à jour"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,field_description:ent_history_employee.field_contract_history__updated_date
 #: model:ir.model.fields,field_description:ent_history_employee.field_salary_history__updated_date
 #: model:ir.model.fields,field_description:ent_history_employee.field_timesheet_cost__updated_date
 msgid "Updated On"
-msgstr ""
+msgstr "Mis à jour le"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_salary_history__current_value
 msgid "Updated Salary"
-msgstr ""
+msgstr "Salaire mis à jour"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_contract_history__current_value
 #: model:ir.model.fields,help:ent_history_employee.field_department_history__current_value
 msgid "Updated Value of Contract"
-msgstr ""
+msgstr "Valeur mise à jour du contrat"
 
 #. module: ent_history_employee
 #: model:ir.model.fields,help:ent_history_employee.field_timesheet_cost__current_value
 msgid "Updated Value of Time Sheet"
-msgstr ""
+msgstr "Valeur mise à jour de la feuille de temps"
 
 #. module: ent_history_employee
 #: model_terms:ir.ui.view,arch_db:ent_history_employee.contract_history_view_list
 msgid "contract"
-msgstr ""
+msgstr "contrat"
 
 #. module: ent_history_employee
 #: model_terms:ir.ui.view,arch_db:ent_history_employee.salary_history_view_list
 msgid "salary_history"
-msgstr ""
+msgstr "historique_salaire"
 
 #. module: ent_history_employee
 #: model_terms:ir.ui.view,arch_db:ent_history_employee.timesheet_cost_view_list
 msgid "timesheet_cost"
-msgstr ""
+msgstr "coût_feuille_de_temps"

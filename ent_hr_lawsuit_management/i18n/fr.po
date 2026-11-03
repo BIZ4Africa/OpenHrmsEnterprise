@@ -18,68 +18,68 @@ msgstr ""
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Activités"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Décoration d’exception d’activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "État de l’activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icône du type d’activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_hr_lawsuit_management
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_form
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__state__cancel
 msgid "Cancelled"
-msgstr ""
+msgstr "Annulé"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__case_details
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_form
 msgid "Case Details"
-msgstr ""
+msgstr "Détails de l’affaire"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__employee_id
 msgid "Choose the Employee"
-msgstr ""
+msgstr "Choisir l’employé"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__first_party_id
 msgid "Choose the company as first Party"
-msgstr ""
+msgstr "Choisir la société comme première partie"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__lawyer_id
 msgid "Choose the contact of Layer from the contact list"
-msgstr ""
+msgstr "Choisir l’avocat dans la liste des contacts"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__partner_id
 msgid "Choose the partner"
-msgstr ""
+msgstr "Choisir le partenaire"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__party2
@@ -87,56 +87,58 @@ msgid ""
 "Choose the second party in the legal issue.It can be Employee, Contacts or "
 "others."
 msgstr ""
+"Choisir la deuxième partie dans le litige. Il peut s’agir d’un employé, d’un"
+" contact ou d’un tiers."
 
 #. module: ent_hr_lawsuit_management
 #: model_terms:ir.actions.act_window,help:ent_hr_lawsuit_management.hr_lawsuit_action
 msgid "Click to Create a New Record."
-msgstr ""
+msgstr "Cliquez pour créer un nouvel enregistrement."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__name
 msgid "Code"
-msgstr ""
+msgstr "Code"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__name
 msgid "Code of the record"
-msgstr ""
+msgstr "Code de l’enregistrement"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__company_id
 msgid "Company"
-msgstr ""
+msgstr "Société"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__court_name
 msgid "Court Name"
-msgstr ""
+msgstr "Nom du tribunal"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__requested_date
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Brouillon"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model,name:ent_hr_lawsuit_management.model_hr_employee
@@ -149,108 +151,108 @@ msgstr "Employé"
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__other_name
 msgid "Enter the details of other type"
-msgstr ""
+msgstr "Saisir les détails de l’autre type"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__state__fail
 msgid "Failed"
-msgstr ""
+msgstr "Perdu"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__first_party_id
 msgid "First Party"
-msgstr ""
+msgstr "Première partie"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Abonnés (partenaires)"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icône Font Awesome, ex. fa-tasks"
 
 #. module: ent_hr_lawsuit_management
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_search
 msgid "Group By"
-msgstr ""
+msgstr "Regrouper par"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__hearing_date
 msgid "Hearing Date"
-msgstr ""
+msgstr "Date d’audience"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model,name:ent_hr_lawsuit_management.model_hr_lawsuit
 msgid "Hr Lawsuit Management"
-msgstr ""
+msgstr "Gestion des litiges RH"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icône"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icône indiquant une activité en exception."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si coché, les nouveaux messages requièrent votre attention."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_error
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si coché, certains messages ont une erreur de livraison."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__judge
 msgid "Judge"
-msgstr ""
+msgstr "Juge"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Dernière mise à jour par"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Dernière mise à jour le"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.module.category,name:ent_hr_lawsuit_management.module_lawsuit_category
 msgid "Lawsuit"
-msgstr ""
+msgstr "Litige"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__lawyer_id
 msgid "Lawyer"
-msgstr ""
+msgstr "Avocat"
 
 #. module: ent_hr_lawsuit_management
 #. odoo-python
@@ -261,176 +263,176 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_search
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.view_employee_form
 msgid "Legal Actions"
-msgstr ""
+msgstr "Actions juridiques"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.actions.act_window,name:ent_hr_lawsuit_management.hr_lawsuit_action
 msgid "Legal Management"
-msgstr ""
+msgstr "Gestion juridique"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_employee__legal_count
 msgid "Legal actions count of the employee"
-msgstr ""
+msgstr "Nombre d’actions juridiques de l’employé"
 
 #. module: ent_hr_lawsuit_management
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_form
 msgid "Loss"
-msgstr ""
+msgstr "Perdu"
 
 #. module: ent_hr_lawsuit_management
 #: model:res.groups,name:ent_hr_lawsuit_management.law_manager
 msgid "Manager Law"
-msgstr ""
+msgstr "Responsable juridique"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erreur de livraison du message"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__case_details
 msgid "More details of the case"
-msgstr ""
+msgstr "Plus de détails sur l’affaire"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Échéance de mon activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__other_name
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__party2_name
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__court_name
 msgid "Name of the Court"
-msgstr ""
+msgstr "Nom du tribunal"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__judge
 msgid "Name of the Judge"
-msgstr ""
+msgstr "Nom du juge"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__company_id
 msgid "Name of the company of the user"
-msgstr ""
+msgstr "Nom de la société de l’utilisateur"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__party2_name
 msgid "Name of the second party"
-msgstr ""
+msgstr "Nom de la deuxième partie"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Événement d’agenda de la prochaine activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Échéance de la prochaine activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Résumé de la prochaine activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Type de la prochaine activité"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Nombre d’actions"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Nombre d’erreurs"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une action"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Nombre de messages en erreur de livraison"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__party2__other
 msgid "Others"
-msgstr ""
+msgstr "Autres"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__partner_id
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__party2__partner
 msgid "Partner"
-msgstr ""
+msgstr "Partenaire"
 
 #. module: ent_hr_lawsuit_management
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_form
 msgid "Process"
-msgstr ""
+msgstr "Procédure"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__ref_no
 msgid "Reference Number"
-msgstr ""
+msgstr "Numéro de référence"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__ref_no
 msgid "Reference number of the record"
-msgstr ""
+msgstr "Numéro de référence de l’enregistrement"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Utilisateur responsable"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__state__running
 msgid "Running"
-msgstr ""
+msgstr "En cours"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Erreur de livraison SMS"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__party2
 msgid "Second Party"
-msgstr ""
+msgstr "Deuxième partie"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__requested_date
 msgid "Start Date"
-msgstr ""
+msgstr "Date de début"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__state
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__state
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_search
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__activity_state
@@ -440,34 +442,38 @@ msgid ""
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Statut basé sur les activités :\n"
+"En retard : l’échéance est dépassée\n"
+"Aujourd’hui : l’activité est prévue aujourd’hui\n"
+"Planifié : activités futures."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Type de l’activité en exception sur l’enregistrement."
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__hearing_date
 msgid "Upcoming hearing date"
-msgstr ""
+msgstr "Date de la prochaine audience"
 
 #. module: ent_hr_lawsuit_management
 #: model:res.groups,name:ent_hr_lawsuit_management.law_user
 msgid "User Law"
-msgstr ""
+msgstr "Utilisateur juridique"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,field_description:ent_hr_lawsuit_management.field_hr_lawsuit__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields,help:ent_hr_lawsuit_management.field_hr_lawsuit__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historique de communication du site web"
 
 #. module: ent_hr_lawsuit_management
 #: model:ir.model.fields.selection,name:ent_hr_lawsuit_management.selection__hr_lawsuit__state__won
 #: model_terms:ir.ui.view,arch_db:ent_hr_lawsuit_management.hr_lawsuit_view_form
 msgid "Won"
-msgstr ""
+msgstr "Gagné"

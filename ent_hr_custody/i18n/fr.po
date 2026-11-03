@@ -29,7 +29,7 @@ msgstr "# Équipements"
 #. odoo-python
 #: code:addons/ent_hr_custody/models/hr_custody.py:0
 msgid "/web#id=%s&view_type=form&model=hr.custody&menu_id="
-msgstr ""
+msgstr "/web#id=%s&view_type=form&model=hr.custody&menu_id="
 
 #. module: ent_hr_custody
 #: model:mail.template,body_html:ent_hr_custody.custody_email_notification_template
@@ -171,23 +171,23 @@ msgid ""
 "                </table>\n"
 "            "
 msgstr ""
-"<p>Cher ${(object.employee.name)},<br/><br/>\n"
+"<p>Cher {{ object.employee.name }},<br/><br/>\n"
 "                          Vous êtes en possession du patrimoine de l'entreprise\n"
-"                          <strong>\"${(object.custody_name.name)}\"</strong>\n"
-"                          depuis <strong>${(object.return_date)}.</strong><br/><br/>\n"
+"                          <strong>\"{{ object.custody_name.name }}\"</strong>\n"
+"                          depuis <strong>{{ object.return_date }}.</strong><br/><br/>\n"
 "                          Veuillez restituer la propriété dès que possible.<br/><br/></p>\n"
 "                          Cordialement,<br/><br/>\n"
-"                          ${(object.company_id.name)}"
+"                          {{ object.company_id.name }}"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Activités"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_exception_decoration
@@ -197,34 +197,34 @@ msgstr "Activité Exception Décoration"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "État de l’activité"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icône du type d’activité"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Approve"
-msgstr ""
+msgstr "Approuver"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__hr_custody__state__approved
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__report_custody__state__approved
 msgid "Approved"
-msgstr ""
+msgstr "Approuvé"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.contract_renewal_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_refuse_view_form
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #. module: ent_hr_custody
 #: model_terms:ir.actions.act_window,help:ent_hr_custody.custody_property_action
@@ -238,7 +238,7 @@ msgstr "Cliquez pour créer un nouvel enregistrement."
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__name
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__name
 msgid "Code"
-msgstr ""
+msgstr "Code"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__company_id
@@ -246,7 +246,7 @@ msgstr ""
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__company_id
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__company_id
 msgid "Company"
-msgstr ""
+msgstr "Société"
 
 #. module: ent_hr_custody
 #: model:ir.model,name:ent_hr_custody.model_contract_renewal
@@ -256,12 +256,12 @@ msgstr "Nom de garde des RH"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_employee__equipment_count
 msgid "Count of Equipments"
-msgstr ""
+msgstr "Nombre d’équipements"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_employee__custody_count
 msgid "Count of custody"
-msgstr ""
+msgstr "Nombre de biens confiés"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_contract_renewal__create_uid
@@ -269,7 +269,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_refuse__create_uid
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_contract_renewal__create_date
@@ -277,7 +277,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_refuse__create_date
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_custody
 #. odoo-python
@@ -288,18 +288,18 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_search
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.view_employee_form
 msgid "Custody"
-msgstr ""
+msgstr "Bien confié"
 
 #. module: ent_hr_custody
 #: model:ir.actions.act_window,name:ent_hr_custody.report_custody_action
 #: model:ir.ui.menu,name:ent_hr_custody.custody_report_menu_do_stuff
 msgid "Custody Analysis"
-msgstr ""
+msgstr "Analyse des biens confiés"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_search
 msgid "Custody Name"
-msgstr ""
+msgstr "Nom du bien confié"
 
 #. module: ent_hr_custody
 #: model:ir.model,name:ent_hr_custody.model_custody_property
@@ -315,35 +315,35 @@ msgstr "custody.refuse"
 #: model:ir.actions.act_window,name:ent_hr_custody.contract_renewal_action
 #: model:ir.ui.menu,name:ent_hr_custody.hr_custody_menu
 msgid "Custody Request"
-msgstr ""
+msgstr "Demande de bien confié"
 
 #. module: ent_hr_custody
 #: model:mail.template,name:ent_hr_custody.custody_email_notification_template
 msgid "Custody e-mail template"
-msgstr ""
+msgstr "Modèle d’e-mail de bien confié"
 
 #. module: ent_hr_custody
 #. odoo-python
 #: code:addons/ent_hr_custody/models/hr_custody.py:0
 msgid "Custody is not available now"
-msgstr ""
+msgstr "Le bien confié n’est pas disponible actuellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__custody_name
 msgid "Custody property name"
-msgstr ""
+msgstr "Nom du bien confié"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_contract_renewal__returned_date
 msgid "Date of the renewal"
-msgstr ""
+msgstr "Date du renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__desc
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__desc
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_property_view_form
 msgid "Description"
-msgstr ""
+msgstr "Description"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_contract_renewal__display_name
@@ -352,13 +352,13 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__display_name
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__hr_custody__state__draft
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__report_custody__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Brouillon"
 
 #. module: ent_hr_custody
 #: model:ir.model,name:ent_hr_custody.model_hr_employee
@@ -372,7 +372,7 @@ msgstr "Employé"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__employee
 msgid "Employee Name"
-msgstr ""
+msgstr "Nom de l’employé"
 
 #. module: ent_hr_custody
 #. odoo-python
@@ -380,12 +380,12 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_property_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.view_employee_form
 msgid "Equipments"
-msgstr ""
+msgstr "Équipements"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_partner_ids
@@ -395,12 +395,12 @@ msgstr "Abonnés (partenaires)"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icône Font Awesome, ex. fa-tasks"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_search
 msgid "Group By"
-msgstr ""
+msgstr "Regrouper par"
 
 #. module: ent_hr_custody
 #: model:ir.actions.server,name:ent_hr_custody.hr_custody_data_reminders_ir_actions_server
@@ -410,7 +410,7 @@ msgstr "Notification de retour de garde RH"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_hr_custody
 #. odoo-python
@@ -427,6 +427,17 @@ msgid ""
 "background-image: none; background-color: #875A7B; border: 1px solid "
 "#875A7B; border-radius:3px;\"> Renew %s</a></div>"
 msgstr ""
+"Bonjour %s,<br>Conformément au %s, vous avez pris %s le %s pour le motif "
+"suivant : %s. Nous vous rappelons que vous devez le restituer au plus tard "
+"le %s. Sinon, vous pouvez renouveler le numéro de référence (%s) en "
+"prolongeant la date de retour via le lien suivant.<br> <div style=\"text-"
+"align: center; margin-top: 16px;\"><a href=\"%s\" style=\"padding: 5px 10px;"
+" font-size: 12px; line-height: 18px; color: #FFFFFF; border-"
+"color:#875A7B;text-decoration: none; display: inline-block; margin-bottom: "
+"0px; font-weight: 400;text-align: center; vertical-align: middle; cursor: "
+"pointer; white-space: nowrap; background-image: none; background-color: "
+"#875A7B; border: 1px solid #875A7B; border-radius:3px;\"> Renouveler "
+"%s</a></div>"
 
 #. module: ent_hr_custody
 #: model:ir.model,name:ent_hr_custody.model_hr_custody
@@ -440,12 +451,12 @@ msgstr "Gestion de la garde des ressources humaines"
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__id
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icône"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__activity_exception_icon
@@ -467,27 +478,27 @@ msgstr "Si coché, certains messages ont une erreur de livraison."
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__image
 msgid "Image"
-msgstr ""
+msgstr "Image"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__notes
 msgid "Internal Notes"
-msgstr ""
+msgstr "Notes internes"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__mail_send
 msgid "Is mail send or not"
-msgstr ""
+msgstr "Indique si le mail a été envoyé"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__renew_reject
 msgid "Is renew rejected or not"
-msgstr ""
+msgstr "Indique si le renouvellement a été refusé"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_contract_renewal__write_uid
@@ -509,22 +520,22 @@ msgstr "Dernière mise à jour le"
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__location_id
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__location
 msgid "Location"
-msgstr ""
+msgstr "Emplacement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__location_id
 msgid "Locations of product"
-msgstr ""
+msgstr "Emplacements du produit"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__mail_send
 msgid "Mail Send"
-msgstr ""
+msgstr "Envoi du mail"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__image_medium
 msgid "Medium-sized image"
-msgstr ""
+msgstr "Image de taille moyenne"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__image_medium
@@ -546,27 +557,27 @@ msgstr "Erreur de livraison du message"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Échéance de mon activité"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_property_view_form
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__name
 msgid "Name of property"
-msgstr ""
+msgstr "Nom du bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Événement d’agenda de la prochaine activité"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_date_deadline
@@ -586,20 +597,20 @@ msgstr "Type d'activité suivant"
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__custody_property__property_selection__empty
 msgid "No Connection"
-msgstr ""
+msgstr "Aucune connexion"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__notes
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Notes"
-msgstr ""
+msgstr "Notes"
 
 #. module: ent_hr_custody
 #: model:mail.template,subject:ent_hr_custody.custody_email_notification_template
 msgid "Notification to return company asset- {{object.custody_name.name }}"
 msgstr ""
-"Notification de restitution des actifs de "
-"l'entreprise-${object.custody_name.name}"
+"Notification de restitution des actifs de l'entreprise-{{ "
+"object.custody_name.name }}"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_needaction_counter
@@ -625,37 +636,37 @@ msgstr "Nombre de messages avec erreur de livraison"
 #. odoo-python
 #: code:addons/ent_hr_custody/models/hr_custody.py:0
 msgid "Please Give Valid Return Date"
-msgstr ""
+msgstr "Veuillez saisir une date de retour valide"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.contract_renewal_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_refuse_view_form
 msgid "Proceed"
-msgstr ""
+msgstr "Continuer"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__product_id
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__product_id
 msgid "Product"
-msgstr ""
+msgstr "Produit"
 
 #. module: ent_hr_custody
 #. odoo-python
 #: code:addons/ent_hr_custody/models/hr_custody.py:0
 msgid "Product is not available now"
-msgstr ""
+msgstr "Le produit n’est pas disponible actuellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__custody_property__property_selection__product
 msgid "Products"
-msgstr ""
+msgstr "Produits"
 
 #. module: ent_hr_custody
 #: model:ir.actions.act_window,name:ent_hr_custody.custody_property_action
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__custody_name
 #: model:ir.ui.menu,name:ent_hr_custody.custody_property_menu
 msgid "Property"
-msgstr ""
+msgstr "Bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__property_selection
@@ -666,38 +677,38 @@ msgstr "Property from"
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__name
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__custody_name
 msgid "Property Name"
-msgstr ""
+msgstr "Nom du bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__custody_name
 msgid "Property name"
-msgstr ""
+msgstr "Nom du bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__property_type
 msgid "Property type"
-msgstr ""
+msgstr "Type de bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__quantity
 msgid "Quantity"
-msgstr ""
+msgstr "Quantité"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__quantity
 msgid "Quantity of the product"
-msgstr ""
+msgstr "Quantité du produit"
 
 #. module: ent_hr_custody
 #. odoo-python
 #: code:addons/ent_hr_custody/models/hr_custody.py:0
 msgid "REMINDER On %s"
-msgstr ""
+msgstr "RAPPEL le %s"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_refuse__reason
@@ -706,38 +717,38 @@ msgstr ""
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_refuse__reason
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__purpose
 msgid "Reason"
-msgstr ""
+msgstr "Motif"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__rejected_reason
 msgid "Reason for the rejection"
-msgstr ""
+msgstr "Motif du refus"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Refuse"
-msgstr ""
+msgstr "Refuser"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__hr_custody__state__rejected
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__report_custody__state__rejected
 msgid "Refused"
-msgstr ""
+msgstr "Refusé"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__rejected_reason
 msgid "Rejected Reason"
-msgstr ""
+msgstr "Motif du refus"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Renew"
-msgstr ""
+msgstr "Renouveler"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__renew_reject
 msgid "Renew Reject"
-msgstr ""
+msgstr "Refuser le renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__renew_rejected_reason
@@ -752,27 +763,27 @@ msgstr "Renouveler la date de retour"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__renew_rejected_reason
 msgid "Renew rejected reason"
-msgstr ""
+msgstr "Motif du refus de renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__renew_return_date
 msgid "Renew return date"
-msgstr ""
+msgstr "Date de retour renouvelée"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Renewal Approval"
-msgstr ""
+msgstr "Approbation du renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_contract_renewal__returned_date
 msgid "Renewal Date"
-msgstr ""
+msgstr "Date de renouvellement"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.contract_renewal_view_form
 msgid "Renewal Request"
-msgstr ""
+msgstr "Demande de renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__renew_date
@@ -784,12 +795,12 @@ msgstr "Date de retour de renouvellement"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__renew_date
 msgid "Renewed date of property"
-msgstr ""
+msgstr "Date de renouvellement du bien"
 
 #. module: ent_hr_custody
 #: model:ir.ui.menu,name:ent_hr_custody.custody_report_menu_root
 msgid "Report"
-msgstr ""
+msgstr "Rapport"
 
 #. module: ent_hr_custody
 #: model:ir.model,name:ent_hr_custody.model_report_custody
@@ -800,64 +811,64 @@ msgstr "Custody Analysis"
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__date_request
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__date_request
 msgid "Requested Date"
-msgstr ""
+msgstr "Date demandée"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__purpose
 msgid "Requested Reason"
-msgstr ""
+msgstr "Motif de la demande"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__date_request
 msgid "Requested date"
-msgstr ""
+msgstr "Date demandée"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__date_request
 msgid "Requested date of custody"
-msgstr ""
+msgstr "Date demandée du bien confié"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Utilisateur responsable"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Return"
-msgstr ""
+msgstr "Retour"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__return_date
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__return_date
 msgid "Return Date"
-msgstr ""
+msgstr "Date de retour"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__return_date
 msgid "Return date"
-msgstr ""
+msgstr "Date de retour"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__renew_date
 msgid "Return date for the renewal"
-msgstr ""
+msgstr "Date de retour pour le renouvellement"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__return_date
 msgid "Return date of property"
-msgstr ""
+msgstr "Date de retour du bien"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_report_custody__renew_return_date
 msgid "Return date of renewed property"
-msgstr ""
+msgstr "Date de retour du bien renouvelé"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__hr_custody__state__returned
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__report_custody__state__returned
 msgid "Returned"
-msgstr ""
+msgstr "Retourné"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__message_has_sms_error
@@ -867,7 +878,7 @@ msgstr "Erreur de livraison SMS"
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__property_selection
 msgid "Select the property"
-msgstr ""
+msgstr "Sélectionner le bien"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
@@ -877,7 +888,7 @@ msgstr "Envoyer pour approbation"
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
 msgid "Send Mail"
-msgstr ""
+msgstr "Envoyer le mail"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_form
@@ -887,7 +898,7 @@ msgstr "Définir sur Brouillon"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__image_small
 msgid "Small-sized image"
-msgstr ""
+msgstr "Image de petite taille"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__image_small
@@ -903,19 +914,19 @@ msgstr ""
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__location
 msgid "Source location of the product"
-msgstr ""
+msgstr "Emplacement source du produit"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__state
 msgid "State in hr custody"
-msgstr ""
+msgstr "État dans les biens confiés RH"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__state
 #: model:ir.model.fields,field_description:ent_hr_custody.field_report_custody__state
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.hr_custody_view_search
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__activity_state
@@ -933,7 +944,7 @@ msgstr ""
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_custody_property__stock_quant_ids
 msgid "Stock"
-msgstr ""
+msgstr "Stock"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__image
@@ -949,21 +960,22 @@ msgid ""
 "This report allows you to analyse all Custody\n"
 "            Requests."
 msgstr ""
+"Ce rapport vous permet d’analyser toutes les demandes de biens confiés."
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.view_report_custody
 msgid "Ticket Analysis"
-msgstr ""
+msgstr "Analyse des tickets"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__read_only
 msgid "To check the fields is readonly"
-msgstr ""
+msgstr "Champ technique de contrôle en lecture seule"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_custody_property__stock_quant_ids
 msgid "To get stock location"
-msgstr ""
+msgstr "Pour obtenir l’emplacement de stock"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__activity_exception_decoration
@@ -974,7 +986,7 @@ msgstr "Type d’activité exceptionnelle enregistrée."
 #: model:ir.actions.act_window,name:ent_hr_custody.custody_refuse_action
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_refuse_view_form
 msgid "Update Reason"
-msgstr ""
+msgstr "Motif de mise à jour"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields.selection,name:ent_hr_custody.selection__hr_custody__state__to_approve
@@ -985,7 +997,7 @@ msgstr "En attente d'approbation"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,help:ent_hr_custody.field_hr_custody__website_message_ids
@@ -995,15 +1007,15 @@ msgstr "Historique des communications du site Web"
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__read_only
 msgid "check field"
-msgstr ""
+msgstr "champ de contrôle"
 
 #. module: ent_hr_custody
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.contract_renewal_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_custody.custody_refuse_view_form
 msgid "or"
-msgstr ""
+msgstr "ou"
 
 #. module: ent_hr_custody
 #: model:ir.model.fields,field_description:ent_hr_custody.field_hr_custody__property_type
 msgid "type"
-msgstr ""
+msgstr "type"

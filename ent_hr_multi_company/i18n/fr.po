@@ -1,15 +1,43 @@
-# Translation of Odoo Server.
-# This file contains the translation of the following modules:
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0\n"
+"Project-Id-Version: Odoo Server 19.0+e\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 11:54+0000\n"
-"PO-Revision-Date: 2026-05-14 11:54+0000\n"
+"POT-Creation-Date: 2026-11-03 10:35+0000\n"
+"PO-Revision-Date: 2026-11-03 10:35+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: ent_hr_multi_company
+#: model:ir.model,name:ent_hr_multi_company.model_hr_attendance
+msgid "Attendance"
+msgstr "Présence"
+
+#. module: ent_hr_multi_company
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_attendance__company_id
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_salary_rule_category__company_id
+#: model:ir.model.fields,help:ent_hr_multi_company.field_hr_attendance__company_id
+#: model:ir.model.fields,help:ent_hr_multi_company.field_hr_salary_rule_category__company_id
+msgid "Company"
+msgstr "Société"
+
+#. module: ent_hr_multi_company
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_attendance__display_name
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_salary_rule_category__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: ent_hr_multi_company
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_attendance__id
+#: model:ir.model.fields,field_description:ent_hr_multi_company.field_hr_salary_rule_category__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ent_hr_multi_company
+#: model:ir.model,name:ent_hr_multi_company.model_hr_salary_rule_category
+msgid "Salary Rule Category"
+msgstr "Catégorie de règle salariale"
