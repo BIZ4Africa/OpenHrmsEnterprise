@@ -18,62 +18,62 @@ msgstr ""
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_employee__announcement_count
 msgid "# Announcements"
-msgstr ""
+msgstr "# Annonces"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Activités"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Décoration d’exception d’activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "État de l’activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icône du type d’activité"
 
 #. module: ent_hr_reward_warning
 #: model:res.groups,name:ent_hr_reward_warning.res_groups_administrator
 msgid "Administrator"
-msgstr ""
+msgstr "Administrateur"
 
 #. module: ent_hr_reward_warning
 #: model:ir.module.category,name:ent_hr_reward_warning.ir_module_category_announcement
 msgid "Announcement"
-msgstr ""
+msgstr "Annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__announcement
 msgid "Announcement Content"
-msgstr ""
+msgstr "Contenu de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "Announcement Reason"
-msgstr ""
+msgstr "Motif de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__announcement_reason
 msgid "Announcement Subject"
-msgstr ""
+msgstr "Objet de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__announcement_type
 msgid "Announcement Type"
-msgstr ""
+msgstr "Type d’annonce"
 
 #. module: ent_hr_reward_warning
 #. odoo-python
@@ -85,107 +85,107 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.view_employee_form
 msgid "Announcements"
-msgstr ""
+msgstr "Annonces"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_form
 msgid "Approve"
-msgstr ""
+msgstr "Approuver"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__state__approved
 msgid "Approved"
-msgstr ""
+msgstr "Approuvé"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "Approved Letters"
-msgstr ""
+msgstr "Lettres approuvées"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__attachment_ids
 msgid "Attachment"
-msgstr ""
+msgstr "Pièce jointe"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__announcement_type__department
 msgid "By Department"
-msgstr ""
+msgstr "Par service"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__announcement_type__employee
 msgid "By Employee"
-msgstr ""
+msgstr "Par employé"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__announcement_type__job_position
 msgid "By Job Position"
-msgstr ""
+msgstr "Par poste"
 
 #. module: ent_hr_reward_warning
 #: model:ir.module.category,description:ent_hr_reward_warning.ir_module_category_announcement
 msgid "Category for Announcement"
-msgstr ""
+msgstr "Catégorie de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.actions.act_window,help:ent_hr_reward_warning.hr_announcement_action
 msgid "Click to Create a New Record."
-msgstr ""
+msgstr "Cliquez pour créer un nouvel enregistrement."
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__name
 msgid "Code No:"
-msgstr ""
+msgstr "N° de code :"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__company_id
 msgid "Company"
-msgstr ""
+msgstr "Société"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_employee__announcement_count
 msgid "Count of Announcement's"
-msgstr ""
+msgstr "Nombre d’annonces"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__requested_date
 msgid "Create Date of Record"
-msgstr ""
+msgstr "Date de création de l’enregistrement"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__department_ids
 msgid "Department's which want to see this announcement"
-msgstr ""
+msgstr "Services qui doivent voir cette annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__department_ids
 msgid "Departments"
-msgstr ""
+msgstr "Services"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Brouillon"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model,name:ent_hr_reward_warning.model_hr_employee
@@ -196,270 +196,270 @@ msgstr "Employé"
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__employee_ids
 msgid "Employee's which want to see this announcement"
-msgstr ""
+msgstr "Employés qui doivent voir cette annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__employee_ids
 msgid "Employees"
-msgstr ""
+msgstr "Employés"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__date_end
 msgid "End Date"
-msgstr ""
+msgstr "Date de fin"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__date_end
 msgid "End date of announcement want too see"
-msgstr ""
+msgstr "Date de fin de visibilité de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__state__expired
 msgid "Expired"
-msgstr ""
+msgstr "Expiré"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Abonnés (partenaires)"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icône Font Awesome, ex. fa-tasks"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_form
 msgid "General Announcement"
-msgstr ""
+msgstr "Annonce générale"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "General Announcements"
-msgstr ""
+msgstr "Annonces générales"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model,name:ent_hr_reward_warning.model_hr_announcement
 msgid "HR Announcement"
-msgstr ""
+msgstr "Annonce RH"
 
 #. module: ent_hr_reward_warning
 #: model:ir.actions.server,name:ent_hr_reward_warning.hr_announcement_cron_ir_actions_server
 msgid "HR Announcement Expiry Date"
-msgstr ""
+msgstr "Date d’expiration de l’annonce RH"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icône"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icône indiquant une activité en exception."
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si coché, les nouveaux messages requièrent votre attention."
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__message_has_error
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si coché, certains messages ont une erreur de livraison."
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "Is a General Announcement"
-msgstr ""
+msgstr "Est une annonce générale"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__is_announcement
 msgid "Is general Announcement?"
-msgstr ""
+msgstr "Est-ce une annonce générale ?"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__position_ids
 msgid "Job Position's which want to see this announcement"
-msgstr ""
+msgstr "Postes qui doivent voir cette annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__position_ids
 msgid "Job Positions"
-msgstr ""
+msgstr "Postes"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Dernière mise à jour par"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Dernière mise à jour le"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__announcement
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_form
 msgid "Letter"
-msgstr ""
+msgstr "Lettre"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__company_id
 msgid "Login user Company"
-msgstr ""
+msgstr "Société de l’utilisateur connecté"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erreur de livraison du message"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Échéance de mon activité"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Événement d’agenda de la prochaine activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Échéance de la prochaine activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Résumé de la prochaine activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Type de la prochaine activité"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Nombre d’actions"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Nombre d’erreurs"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une action"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Nombre de messages en erreur de livraison"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_form
 msgid "Refuse"
-msgstr ""
+msgstr "Refuser"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__state__rejected
 msgid "Refused"
-msgstr ""
+msgstr "Refusé"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__requested_date
 msgid "Requested Date"
-msgstr ""
+msgstr "Date demandée"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Utilisateur responsable"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Erreur de livraison SMS"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__announcement_type
 msgid "Select the type of employee"
-msgstr ""
+msgstr "Sélectionner le type d’employé"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_form
 msgid "Send For Approval"
-msgstr ""
+msgstr "Envoyer pour approbation"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__name
 msgid "Sequence Number of the Announcement"
-msgstr ""
+msgstr "Numéro de séquence de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__date_start
 msgid "Start Date"
-msgstr ""
+msgstr "Date de début"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__date_start
 msgid "Start date of announcement want to see"
-msgstr ""
+msgstr "Date de début de visibilité de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "State"
-msgstr ""
+msgstr "État"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__state
 msgid "State of the Announcement"
-msgstr ""
+msgstr "État de l’annonce"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__state
 #: model_terms:ir.ui.view,arch_db:ent_hr_reward_warning.hr_announcement_view_search
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__activity_state
@@ -473,34 +473,34 @@ msgstr ""
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__announcement_reason
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__is_announcement
 msgid "To set Announcement as general announcement"
-msgstr ""
+msgstr "Pour définir l’annonce comme annonce générale"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Type de l’activité en exception sur l’enregistrement."
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields.selection,name:ent_hr_reward_warning.selection__hr_announcement__state__to_approve
 msgid "Waiting For Approval"
-msgstr ""
+msgstr "En attente d’approbation"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,field_description:ent_hr_reward_warning.field_hr_announcement__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historique de communication du site web"
 
 #. module: ent_hr_reward_warning
 #: model:ir.model.fields,help:ent_hr_reward_warning.field_hr_announcement__attachment_ids
 msgid "You can attach the copy of your Letter"
-msgstr ""
+msgstr "Vous pouvez joindre une copie de votre lettre"

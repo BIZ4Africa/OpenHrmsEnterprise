@@ -19,22 +19,22 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_hr_employee_updation.hr_contract_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_employee_updation.res_config_settings_view_form
 msgid "<span>days</span>"
-msgstr ""
+msgstr "<span>jours</span>"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__birth_date
 msgid "Birth date of family member"
-msgstr ""
+msgstr "Date de naissance du membre de la famille"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model,name:ent_hr_employee_updation.model_res_config_settings
@@ -44,12 +44,12 @@ msgstr "Paramètres de configuration"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__member_contact
 msgid "Contact No"
-msgstr ""
+msgstr "N° de contact"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__member_contact
 msgid "Contact Number of the Member"
-msgstr ""
+msgstr "Numéro de contact du membre"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model,name:ent_hr_employee_updation.model_hr_contract
@@ -60,29 +60,29 @@ msgstr "Contrat de l'employé"
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__create_uid
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_relation__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__create_date
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_relation__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__birth_date
 msgid "DOB"
-msgstr ""
+msgstr "Date de naissance"
 
 #. module: ent_hr_employee_updation
 #: model_terms:ir.ui.view,arch_db:ent_hr_employee_updation.view_employee_form
 msgid "Dependence Details"
-msgstr ""
+msgstr "Détails des dépendants"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__display_name
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_relation__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model,name:ent_hr_employee_updation.model_hr_employee
@@ -93,7 +93,7 @@ msgstr "Employé"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee__joining_date
 msgid "Employee joining date computed from the contract start date"
-msgstr ""
+msgstr "Date d’embauche calculée à partir de la date de début du contrat"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee__id_expiry_date
@@ -108,27 +108,27 @@ msgstr "Date d'expiration de la pièce d'identité du passeport"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__fam_ids
 msgid "Family"
-msgstr ""
+msgstr "Famille"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee__fam_ids
 msgid "Family Information"
-msgstr ""
+msgstr "Informations familiales"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Abonnés (partenaires)"
 
 #. module: ent_hr_employee_updation
 #: model:ir.actions.server,name:ent_hr_employee_updation.ir_cron_hr_employee_data_expiration_ir_actions_server
 msgid "HR Employee Data Expiration"
-msgstr ""
+msgstr "Expiration des données d'employés"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model,name:ent_hr_employee_updation.model_hr_employee_family
@@ -138,60 +138,60 @@ msgstr "Famille d'employés des RH"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model,name:ent_hr_employee_updation.model_hr_employee_relation
 msgid "Hr Employee Relation"
-msgstr ""
+msgstr "Lien de parenté de l’employé"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__id
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_relation__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__id_attachment_ids
 msgid "ID Attachment"
-msgstr "Attachment"
+msgstr "Pièce jointe de la pièce d'identité"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__id_expiry_date
 msgid "ID Expiry Date"
-msgstr "Expiry Date"
+msgstr "Date d'expiration de la pièce d'identité"
 
 #. module: ent_hr_employee_updation
 #. odoo-python
 #: code:addons/ent_hr_employee_updation/models/hr_employee.py:0
 msgid "ID-%s Expired On %s"
-msgstr ""
+msgstr "ID-%s expiré le %s"
 
 #. module: ent_hr_employee_updation
 #: model_terms:ir.ui.view,arch_db:ent_hr_employee_updation.view_employee_form
 msgid "Identification ID"
-msgstr ""
+msgstr "N° d'identification"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si coché, les nouveaux messages requièrent votre attention."
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__message_has_error
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si coché, certains messages ont une erreur de livraison."
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__joining_date
 msgid "Joining Date"
-msgstr ""
+msgstr "Date d'engagement"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__write_uid
@@ -208,125 +208,125 @@ msgstr "Dernière mise à jour le"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__member_name
 msgid "Member name in Family"
-msgstr ""
+msgstr "Nom du membre dans la famille"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erreur de livraison du message"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__personal_mobile
 msgid "Mobile"
-msgstr ""
+msgstr "Mobile"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__member_name
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_contract__notice_days
 msgid "Notice Days"
-msgstr ""
+msgstr "Jours de préavis"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_contract__notice_days
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_res_config_settings__notice_period
 msgid "Notice Period"
-msgstr ""
+msgstr "Période de préavis"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_res_config_settings__no_of_days
 msgid "Notice period days"
-msgstr ""
+msgstr "Nbre de jours"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Nombre d’actions"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_res_config_settings__no_of_days
 msgid "Number of Days of Notice Period"
-msgstr ""
+msgstr "Jours de préavis"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Nombre d’erreurs"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une action"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Nombre de messages en erreur de livraison"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__passport_attachment_ids
 msgid "Passport Attachment"
-msgstr "Attachment"
+msgstr "Pièce jointe du passeport"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee__passport_expiry_date
 msgid "Passport Expiry Date"
-msgstr "Expiry Date"
+msgstr "Date d'expiration du passeport"
 
 #. module: ent_hr_employee_updation
 #: model_terms:ir.ui.view,arch_db:ent_hr_employee_updation.view_employee_form
 msgid "Passport ID"
-msgstr ""
+msgstr "N° de passeport"
 
 #. module: ent_hr_employee_updation
 #. odoo-python
 #: code:addons/ent_hr_employee_updation/models/hr_employee.py:0
 msgid "Passport-%s Expired On %s"
-msgstr ""
+msgstr "Passeport-%s expiré le %s"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee__personal_mobile
 msgid "Personal mobile number of the employee"
-msgstr ""
+msgstr "Numéro de mobile personnel de l’employé"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_res_config_settings__notice_period
 msgid "Provide Notice Period for Employees"
-msgstr ""
+msgstr "Appliquer un préavis aux employés"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__relation_id
 msgid "Relation"
-msgstr ""
+msgstr "Relation"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_relation__name
 msgid "Relationship"
-msgstr ""
+msgstr "Lien de parenté"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__relation_id
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_relation__name
 msgid "Relationship with the employee"
-msgstr ""
+msgstr "Lien de parenté avec l’employé"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Erreur de livraison SMS"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__employee_id
@@ -336,12 +336,12 @@ msgstr "Sélectionnez l'employé correspondant"
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,field_description:ent_hr_employee_updation.field_hr_employee_family__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee_family__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historique de communication du site web"
 
 #. module: ent_hr_employee_updation
 #: model:ir.model.fields,help:ent_hr_employee_updation.field_hr_employee__passport_attachment_ids
