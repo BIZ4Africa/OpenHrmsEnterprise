@@ -22,7 +22,7 @@
 ################################################################################
 {
     'name': 'Enterprise OpenHRMS Resignation',
-    'version': '18.0.1.0.0',
+    'version': '18.0.1.0.1',
     'category': 'Generic Modules/Human Resources',
     'summary': 'Handle the resignation process of the employee',
     'description': """To handle the resignation of the employee.It Easily 

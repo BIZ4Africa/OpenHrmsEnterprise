@@ -21,7 +21,7 @@
 ########################################################################################
 {
     'name': 'Enterprise Open HRMS Employee History',
-    'version': '18.0.1.0.1',
+    'version': '18.0.1.0.2',
     'category': 'Generic Modules/Human Resources',
     'summary': """History Of Employees In Your Company""",
     'description': """This module helps to manage or track the employee history
