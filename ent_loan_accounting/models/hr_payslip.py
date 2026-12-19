@@ -30,18 +30,22 @@ class HrPayslip(models.Model):
     _inherit = 'hr.payslip'
 
     def action_payslip_done(self):
+        """Mark the loan installments paid for every payslip in the recordset.
+
+        ``self`` may contain a whole payroll batch: each payslip has its own
+        period and its own input lines. Reading ``date_from`` or
+        ``input_line_ids`` on the whole recordset raises
+        ``Expected singleton: hr.payslip(...)`` when a batch is validated.
         """
-           The function mark the loan as paid and call the action paid amount
-           function for creating an invoice.
-        """
-        for line in self.input_line_ids:
-            date_from = self.date_from
-            tym = datetime.combine(fields.Date.from_string(date_from),
-                                   time.min)
-            locale = self.env.context.get('lang') or 'en_US'
-            month = str(
-                babel.dates.format_date(date=tym, format='MMMM-y',
-                                        locale=locale))
-            if line.loan_line_id:
+        for payslip in self:
+            locale = payslip.env.context.get('lang') or 'en_US'
+            for line in payslip.input_line_ids:
+                if not line.loan_line_id:
+                    continue
+                tym = datetime.combine(
+                    fields.Date.from_string(payslip.date_from), time.min)
+                month = str(
+                    babel.dates.format_date(date=tym, format='MMMM-y',
+                                            locale=locale))
                 line.loan_line_id.action_paid_amount(month)
         return super(HrPayslip, self).action_payslip_done()
