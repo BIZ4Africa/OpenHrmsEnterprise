@@ -19,21 +19,18 @@ class TestLoanPayslipBatchValidation(TransactionCase):
     def setUpClass(cls):
         super().setUpClass()
         cls.company = cls.env.company
-        cls.structure = (
-            cls.env.ref(
-                'l10n_cd_hr_payroll.hr_payroll_salary_struct_national_employee',
-                raise_if_not_found=False,
-            )
-            or cls.env['hr.payroll.structure'].search([], limit=1)
-        )
-        if not cls.structure:
-            structure_type = cls.env['hr.payroll.structure.type'].create({
-                'name': 'Loan Batch Test Structure Type',
-            })
-            cls.structure = cls.env['hr.payroll.structure'].create({
-                'name': 'Loan Batch Test Structure',
-                'type_id': structure_type.id,
-            })
+        # Dedicated empty structure: no journal and no lines, so the test
+        # isolates the batch validation hook from accounting postings.
+        structure_type = cls.env['hr.payroll.structure.type'].create({
+            'name': 'Loan Batch Test Structure Type',
+        })
+        structure_vals = {
+            'name': 'Loan Batch Test Structure',
+            'type_id': structure_type.id,
+        }
+        if 'journal_id' in cls.env['hr.payroll.structure']._fields:
+            structure_vals['journal_id'] = False
+        cls.structure = cls.env['hr.payroll.structure'].create(structure_vals)
         cls.input_type = cls.env['hr.payslip.input.type'].search(
             [('code', '=', 'LO')], limit=1)
         if not cls.input_type:
