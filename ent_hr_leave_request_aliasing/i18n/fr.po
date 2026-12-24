@@ -39,12 +39,12 @@ msgstr "Alias Domain"
 #. module: ent_hr_leave_request_aliasing
 #: model_terms:ir.ui.view,arch_db:ent_hr_leave_request_aliasing.res_config_settings_view_form
 msgid "Leave Email Alias"
-msgstr ""
+msgstr "Alias e-mail des congés"
 
 #. module: ent_hr_leave_request_aliasing
 #: model_terms:ir.ui.view,arch_db:ent_hr_leave_request_aliasing.res_config_settings_view_form
 msgid "Leaves"
-msgstr ""
+msgstr "Congés"
 
 #. module: ent_hr_leave_request_aliasing
 #: model:ir.model.fields,field_description:ent_hr_leave_request_aliasing.field_res_config_settings__alias_prefix
@@ -56,7 +56,7 @@ msgstr "Nom d'alias par défaut pour le congé"
 #: model:ir.actions.act_window,name:ent_hr_leave_request_aliasing.res_config_settings_action_email_alias
 #: model:ir.ui.menu,name:ent_hr_leave_request_aliasing.res_config_settings_menu_email_alias
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #. module: ent_hr_leave_request_aliasing
 #: model:ir.model,name:ent_hr_leave_request_aliasing.model_hr_leave
@@ -72,3 +72,8 @@ msgid ""
 "click. Format:- Start subject with 'LEAVE REQUEST'. After your mail content "
 "mention 'Date From:' and 'Date To:'."
 msgstr ""
+"Vous pouvez configurer un alias e-mail générique pour créer facilement des "
+"demandes de congé entrantes. Rédigez un e-mail au format souhaité pour créer"
+" une demande de congé en un clic. Format : commencez l’objet par « LEAVE "
+"REQUEST ». Dans le corps du message, indiquez « Date From: » et « Date To: "
+"»."

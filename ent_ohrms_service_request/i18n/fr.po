@@ -19,207 +19,207 @@ msgstr ""
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_needaction
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Activités"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_exception_decoration
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Décoration d’exception d’activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_state
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "État de l’activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_type_icon
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icône du type d’activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__adjust
 msgid "Adjustment"
-msgstr ""
+msgstr "Ajustement"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Approve"
-msgstr ""
+msgstr "Approuver"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__approved
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__approved
 msgid "Approved"
-msgstr ""
+msgstr "Approuvé"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Assign"
-msgstr ""
+msgstr "Affecter"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__assign
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__assign
 msgid "Assigned"
-msgstr ""
+msgstr "Affecté"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_attachment_count
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__check
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__check
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_execution_view_form
 msgid "Checked"
-msgstr ""
+msgstr "Vérifié"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__checking
 msgid "Checking"
-msgstr ""
+msgstr "Vérification"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__service_executer_id
 msgid "Choose service executer"
-msgstr ""
+msgstr "Choisir l’exécutant du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__client_id
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__client_id
 msgid "Client"
-msgstr ""
+msgstr "Client"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.actions.act_window,help:ent_ohrms_service_request.service_request_action
 msgid "Create new Request"
-msgstr ""
+msgstr "Créer une nouvelle demande"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.actions.act_window,help:ent_ohrms_service_request.service_execution_action
 #: model_terms:ir.actions.act_window,help:ent_ohrms_service_request.service_request_approved_action
 msgid "Create new record"
-msgstr ""
+msgstr "Créer un nouvel enregistrement"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__create_uid
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__create_date
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__service_date
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__execute_date
 msgid "Date Of Reporting"
-msgstr ""
+msgstr "Date du signalement"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__execute_date
 msgid "Date of reporting"
-msgstr ""
+msgstr "Date du signalement"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__display_name
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__draft
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Brouillon"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__employee_id
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__employee_id
 msgid "Employee"
-msgstr ""
+msgstr "Employé"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.actions.act_window,help:ent_ohrms_service_request.service_request_pivot_action
 msgid "Enter the target"
-msgstr ""
+msgstr "Saisir la cible"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__executer_id
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__executer_id
 msgid "Executer"
-msgstr ""
+msgstr "Exécutant"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__state_execute
 msgid "Execution State"
-msgstr ""
+msgstr "État d’exécution"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_follower_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_partner_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Abonnés (partenaires)"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__activity_type_icon
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icône Font Awesome, ex. fa-tasks"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__has_message
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__id
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_exception_icon
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icône"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__activity_exception_icon
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icône indiquant une activité en exception."
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__message_needaction
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si coché, les nouveaux messages requièrent votre attention."
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__message_has_error
@@ -227,7 +227,7 @@ msgstr ""
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__message_has_error
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si coché, certains messages ont une erreur de livraison."
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__notes
@@ -235,250 +235,250 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_execution_view_form
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Internal Notes"
-msgstr ""
+msgstr "Notes internes"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__notes
 msgid "Internal notes"
-msgstr ""
+msgstr "Notes internes"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_is_follower
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__issue
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__issue
 msgid "Issue"
-msgstr ""
+msgstr "Incident"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__service_product_id
 msgid "Item For Service"
-msgstr ""
+msgstr "Article à entretenir"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__write_uid
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Dernière mise à jour par"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__write_date
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Dernière mise à jour le"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_has_error
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erreur de livraison du message"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__my_activity_date_deadline
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Échéance de mon activité"
 
 #. module: ent_ohrms_service_request
 #. odoo-python
 #: code:addons/ent_ohrms_service_request/models/service_request.py:0
 msgid "New"
-msgstr ""
+msgstr "Nouveau"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_calendar_event_id
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "Événement d’agenda de la prochaine activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_date_deadline
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Échéance de la prochaine activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_summary
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Résumé de la prochaine activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_type_id
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Type de la prochaine activité"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_needaction_counter
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Nombre d’actions"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_has_error_counter
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Nombre d’erreurs"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__message_needaction_counter
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une action"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__message_has_error_counter
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Nombre de messages en erreur de livraison"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__other
 msgid "Other"
-msgstr ""
+msgstr "Autre"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_pivot
 msgid "Pivot View"
-msgstr ""
+msgstr "Vue pivot"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__service_product_id
 msgid "Product you want to service"
-msgstr ""
+msgstr "Produit à entretenir"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__rating_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__read_only
 msgid "Read only check field"
-msgstr ""
+msgstr "Champ de contrôle en lecture seule"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__service_name
 msgid "Reason For Service"
-msgstr ""
+msgstr "Motif de l’intervention"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__name
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__name
 msgid "Reference"
-msgstr ""
+msgstr "Référence"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Reject"
-msgstr ""
+msgstr "Refuser"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__reject
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__reject
 msgid "Rejected"
-msgstr ""
+msgstr "Refusé"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__repair
 msgid "Repair"
-msgstr ""
+msgstr "Réparation"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__replace
 msgid "Replace"
-msgstr ""
+msgstr "Remplacement"
 
 #. module: ent_ohrms_service_request
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_report
 msgid "Reporting"
-msgstr ""
+msgstr "Signalement"
 
 #. module: ent_ohrms_service_request
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_requests
 msgid "Request Service"
-msgstr ""
+msgstr "Demander une intervention"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_execution__state_execute__requested
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__state__requested
 msgid "Requested"
-msgstr ""
+msgstr "Demandé"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__activity_user_id
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Utilisateur responsable"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__message_has_sms_error
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Erreur de livraison SMS"
 
 #. module: ent_ohrms_service_request
 #. odoo-python
 #: code:addons/ent_ohrms_service_request/models/service_request.py:0
 msgid "Select Executer For the Requested Service"
-msgstr ""
+msgstr "Sélectionner l’exécutant pour l’intervention demandée"
 
 #. module: ent_ohrms_service_request
 #: model:ir.module.category,name:ent_ohrms_service_request.module_service_execution
 msgid "Service"
-msgstr ""
+msgstr "Service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.actions.act_window,name:ent_ohrms_service_request.service_request_approved_action
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_approve
 msgid "Service Approval"
-msgstr ""
+msgstr "Approbation du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.actions.act_window,name:ent_ohrms_service_request.service_execution_action
 msgid "Service Check"
-msgstr ""
+msgstr "Vérification du service"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_execution_view_form
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_execution_view_list
 msgid "Service Execute"
-msgstr ""
+msgstr "Exécution du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__service_executer_id
 #: model:res.groups,name:ent_ohrms_service_request.service_group_executer
 msgid "Service Executer"
-msgstr ""
+msgstr "Exécutant du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model,name:ent_ohrms_service_request.model_service_execution
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_execution_menu
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_execution_view_form
 msgid "Service Execution"
-msgstr ""
+msgstr "Exécution du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__executer_product
 msgid "Service Item"
-msgstr ""
+msgstr "Article de service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_pivot
 msgid "Service Reporting"
-msgstr ""
+msgstr "Signalement du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.actions.act_window,name:ent_ohrms_service_request.service_request_action
@@ -486,43 +486,43 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_list
 msgid "Service Request"
-msgstr ""
+msgstr "Demande d’intervention"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__type_service
 msgid "Service Type"
-msgstr ""
+msgstr "Type de service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__service_date
 msgid "Service date"
-msgstr ""
+msgstr "Date du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__service_name
 msgid "Service name"
-msgstr ""
+msgstr "Nom du service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__type_service
 msgid "Service type"
-msgstr ""
+msgstr "Type de service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.ui.menu,name:ent_ohrms_service_request.service_root
 msgid "Services"
-msgstr ""
+msgstr "Services"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__state
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__state
 msgid "State"
-msgstr ""
+msgstr "État"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__state_execute
 msgid "State of execution"
-msgstr ""
+msgstr "État d’exécution"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__activity_state
@@ -533,86 +533,90 @@ msgid ""
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Statut basé sur les activités :\n"
+"En retard : l’échéance est dépassée\n"
+"Aujourd’hui : l’activité est prévue aujourd’hui\n"
+"Planifié : activités futures."
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Submit"
-msgstr ""
+msgstr "Soumettre"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__test_id
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__tester_ids
 msgid "Tester"
-msgstr ""
+msgstr "Testeur"
 
 #. module: ent_ohrms_service_request
 #: model_terms:ir.ui.view,arch_db:ent_ohrms_service_request.service_request_view_form
 msgid "Title For Service"
-msgstr ""
+msgstr "Titre de l’intervention"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__service_type
 msgid "Type Of Service"
-msgstr ""
+msgstr "Type de service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__service_type
 msgid "Type for the service request"
-msgstr ""
+msgstr "Type de la demande d’intervention"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__activity_exception_decoration
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Type de l’activité en exception sur l’enregistrement."
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields.selection,name:ent_ohrms_service_request.selection__service_request__service_type__updation
 msgid "Updation"
-msgstr ""
+msgstr "Mise à jour"
 
 #. module: ent_ohrms_service_request
 #: model:ir.actions.act_window,name:ent_ohrms_service_request.service_request_pivot_action
 msgid "View Pivot"
-msgstr ""
+msgstr "Voir le pivot"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__website_message_ids
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__website_message_ids
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_request__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historique de communication du site web"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__read_only
 msgid "check field"
-msgstr ""
+msgstr "champ de contrôle"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__internal_note
 msgid "internal notes"
-msgstr ""
+msgstr "notes internes"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,help:ent_ohrms_service_request.field_service_execution__executer_product
 msgid "service item"
-msgstr ""
+msgstr "article de service"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_execution__test_id
 msgid "test"
-msgstr ""
+msgstr "test"
 
 #. module: ent_ohrms_service_request
 #: model:ir.model.fields,field_description:ent_ohrms_service_request.field_service_request__tester_ids
 msgid "tester"
-msgstr ""
+msgstr "testeur"

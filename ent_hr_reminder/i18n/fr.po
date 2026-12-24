@@ -18,22 +18,22 @@ msgstr ""
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__field_id
 msgid "Choose the field"
-msgstr ""
+msgstr "Choisir le champ"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__model_id
 msgid "Choose the model name"
-msgstr ""
+msgstr "Choisir le nom du modèle"
 
 #. module: ent_hr_reminder
 #: model_terms:ir.actions.act_window,help:ent_hr_reminder.hr_reminder_action
 msgid "Click here to configure new periodic reminder."
-msgstr ""
+msgstr "Cliquez ici pour configurer un nouveau rappel périodique."
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__company_id
 msgid "Company"
-msgstr ""
+msgstr "Société"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__company_id
@@ -43,22 +43,22 @@ msgstr "Company"
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__date_to
 msgid "End Date"
-msgstr ""
+msgstr "Date de fin"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__date_to
@@ -73,18 +73,18 @@ msgstr "Expiry date"
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__field_id
 msgid "Field"
-msgstr ""
+msgstr "Champ"
 
 #. module: ent_hr_reminder
 #: model:ir.model,name:ent_hr_reminder.model_hr_reminder
 #: model_terms:ir.ui.view,arch_db:ent_hr_reminder.hr_reminder_view_form
 msgid "HR Reminder"
-msgstr ""
+msgstr "Rappel RH"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__write_uid
@@ -99,7 +99,7 @@ msgstr "Dernière mise à jour le"
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__model_id
 msgid "Model"
-msgstr ""
+msgstr "Modèle"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__days_before
@@ -109,7 +109,7 @@ msgstr "Nombre de jours avant le rappel"
 #. module: ent_hr_reminder
 #: model_terms:ir.ui.view,arch_db:ent_hr_reminder.hr_reminder_view_list
 msgid "Pop-Up Reminder"
-msgstr ""
+msgstr "Rappel contextuel"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__expiry_date
@@ -119,12 +119,12 @@ msgstr "Date d'expiration du rappel"
 #. module: ent_hr_reminder
 #: model_terms:ir.ui.view,arch_db:ent_hr_reminder.hr_reminder_view_form
 msgid "Reminder Title..."
-msgstr ""
+msgstr "Titre du rappel..."
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__days_before
 msgid "Reminder before"
-msgstr ""
+msgstr "Rappel avant"
 
 #. module: ent_hr_reminder
 #. odoo-javascript
@@ -132,22 +132,22 @@ msgstr ""
 #: model:ir.actions.act_window,name:ent_hr_reminder.hr_reminder_action
 #: model:ir.ui.menu,name:ent_hr_reminder.hr_reminder_menu
 msgid "Reminders"
-msgstr ""
+msgstr "Rappels"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__search_by
 msgid "Search By"
-msgstr ""
+msgstr "Rechercher par"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__search_by
 msgid "Search by the given field"
-msgstr ""
+msgstr "Rechercher par le champ indiqué"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__date_set
 msgid "Select Date"
-msgstr ""
+msgstr "Sélectionner une date"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__date_set
@@ -157,17 +157,17 @@ msgstr "Sélectionnez la date définie du rappel"
 #. module: ent_hr_reminder
 #: model:ir.model.fields.selection,name:ent_hr_reminder.selection__hr_reminder__search_by__set_date
 msgid "Set Date"
-msgstr ""
+msgstr "Définir la date"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields.selection,name:ent_hr_reminder.selection__hr_reminder__search_by__set_period
 msgid "Set Period"
-msgstr ""
+msgstr "Définir la période"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__date_from
 msgid "Start Date"
-msgstr ""
+msgstr "Date de début"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__date_from
@@ -177,20 +177,20 @@ msgstr "Start date"
 #. module: ent_hr_reminder
 #: model:ir.model.fields,field_description:ent_hr_reminder.field_hr_reminder__name
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields,help:ent_hr_reminder.field_hr_reminder__name
 msgid "Title of the reminder"
-msgstr ""
+msgstr "Titre du rappel"
 
 #. module: ent_hr_reminder
 #: model:ir.model.fields.selection,name:ent_hr_reminder.selection__hr_reminder__search_by__today
 msgid "Today"
-msgstr ""
+msgstr "Aujourd’hui"
 
 #. module: ent_hr_reminder
 #. odoo-javascript
 #: code:addons/ent_hr_reminder/static/src/xml/reminder_topbar.xml:0
 msgid "View"
-msgstr ""
+msgstr "Vue"

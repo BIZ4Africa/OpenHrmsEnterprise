@@ -18,115 +18,115 @@ msgstr ""
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Action requise"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Approve"
-msgstr ""
+msgstr "Approuver"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__state__approved
 msgid "Approved"
-msgstr ""
+msgstr "Approuvé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__approved_revealing_date
 msgid "Approved Last Day Of Employee"
-msgstr ""
+msgstr "Dernier jour approuvé de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.actions.act_window,name:ent_hr_resignation.hr_resignation_approved_action
 #: model:ir.ui.menu,name:ent_hr_resignation.hr_resignation_menu_approved
 #: model_terms:ir.actions.act_window,help:ent_hr_resignation.hr_resignation_approved_action
 msgid "Approved Resignation"
-msgstr ""
+msgstr "Démission approuvée"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Nombre de pièces jointes"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__state__confirm
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmer"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__resign_confirm_date
 msgid "Confirmed Date"
-msgstr ""
+msgstr "Date de confirmation"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__employee_contract
 msgid "Contract"
-msgstr ""
+msgstr "Contrat"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__employee_contract
 msgid "Contract of the selected employee"
-msgstr ""
+msgstr "Contrat de l’employé sélectionné"
 
 #. module: ent_hr_resignation
 #: model:ir.model,name:ent_hr_resignation.model_hr_resignation
 msgid "Create Model for Employee Resignation"
-msgstr ""
+msgstr "Créer un modèle de démission d’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_employee__resign_date
 msgid "Date of the resignation"
-msgstr ""
+msgstr "Date de la démission"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__resign_confirm_date
 msgid "Date on which the request is confirmed by the employee."
-msgstr ""
+msgstr "Date à laquelle la demande est confirmée par l’employé."
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__approved_revealing_date
 msgid "Date on which the request is confirmed by the manager."
-msgstr ""
+msgstr "Date à laquelle la demande est confirmée par le responsable."
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Dates"
-msgstr ""
+msgstr "Dates"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__department_id
 msgid "Department"
-msgstr ""
+msgstr "Service"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__department_id
 msgid "Department of the employee"
-msgstr ""
+msgstr "Service de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Brouillon"
 
 #. module: ent_hr_resignation
 #: model:ir.model,name:ent_hr_resignation.model_hr_employee
@@ -137,280 +137,284 @@ msgstr "Employé"
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Employee Details"
-msgstr ""
+msgstr "Détails de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.actions.act_window,name:ent_hr_resignation.hr_resignation_action
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_tree
 msgid "Employee Resignation"
-msgstr ""
+msgstr "Démission de l’employé"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.actions.act_window,help:ent_hr_resignation.hr_resignation_action
 msgid "Employee Resignation Form"
-msgstr ""
+msgstr "Formulaire de démission de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__expected_revealing_date
 msgid "Employee requested date on which he is revealing from the company."
-msgstr ""
+msgstr "Date demandée par l’employé pour son départ de la société."
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_employee__fired
 msgid "Fired"
-msgstr ""
+msgstr "Licencié"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.view_employee_filter
 msgid "Fired Employees"
-msgstr ""
+msgstr "Employés licenciés"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__resignation_type__fired
 msgid "Fired by the company"
-msgstr ""
+msgstr "Licencié par la société"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Abonnés"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Abonnés (partenaires)"
 
 #. module: ent_hr_resignation
 #: model:ir.actions.server,name:ent_hr_resignation.ir_cron_data_employee_resignation_ir_actions_server
 msgid "HR Resignation: update employee"
-msgstr ""
+msgstr "Démission RH : mettre à jour l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "A un message"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_employee__fired
 msgid "If checked then employee has fired"
-msgstr ""
+msgstr "Si coché, l’employé a été licencié"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_employee__resigned
 msgid "If checked then employee has resigned"
-msgstr ""
+msgstr "Si coché, l’employé a démissionné"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si coché, les nouveaux messages requièrent votre attention."
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__message_has_error
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si coché, certains messages ont une erreur de livraison."
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Est abonné"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__joined_date
 msgid "Join Date"
-msgstr ""
+msgstr "Date d’embauche"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__joined_date
 msgid "Joining date of the employee.i.e Start date of the first contract"
 msgstr ""
+"Date d’embauche de l’employé, c’est-à-dire la date de début du premier "
+"contrat"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__expected_revealing_date
 msgid "Last Day of Employee"
-msgstr ""
+msgstr "Dernier jour de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Dernière mise à jour par"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Dernière mise à jour le"
 
 #. module: ent_hr_resignation
 #. odoo-python
 #: code:addons/ent_hr_resignation/models/hr_resignation.py:0
 msgid "Last date of the Employee must be anterior to Joining date"
-msgstr ""
+msgstr "La date de fin de l’employé doit être antérieure à la date d’embauche"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erreur de livraison du message"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messages"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__employee_id
 msgid "Name of the employee for whom the request is creating"
-msgstr ""
+msgstr "Nom de l’employé pour lequel la demande est créée"
 
 #. module: ent_hr_resignation
 #. odoo-python
 #: code:addons/ent_hr_resignation/models/hr_resignation.py:0
 msgid "New"
-msgstr ""
+msgstr "Nouveau"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__resignation_type__resigned
 msgid "Normal Resignation"
-msgstr ""
+msgstr "Démission normale"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__notice_period
 msgid "Notice Period"
-msgstr ""
+msgstr "Préavis"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__notice_period
 msgid "Notice period for employee"
-msgstr ""
+msgstr "Préavis de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Nombre d’actions"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Nombre d’erreurs"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une action"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Nombre de messages en erreur de livraison"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__name
 msgid "Order Reference"
-msgstr ""
+msgstr "Référence de la commande"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__read_only
 msgid "Permission for changing the employee"
-msgstr ""
+msgstr "Autorisation de modifier l’employé"
 
 #. module: ent_hr_resignation
 #. odoo-python
 #: code:addons/ent_hr_resignation/models/hr_resignation.py:0
 msgid "Please enter valid dates."
-msgstr ""
+msgstr "Veuillez saisir des dates valides."
 
 #. module: ent_hr_resignation
 #. odoo-python
 #: code:addons/ent_hr_resignation/models/hr_resignation.py:0
 msgid "Please set joining date for employee"
-msgstr ""
+msgstr "Veuillez renseigner la date d’embauche de l’employé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Évaluations"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__reason
 msgid "Reason"
-msgstr ""
+msgstr "Motif"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Reject"
-msgstr ""
+msgstr "Refuser"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields.selection,name:ent_hr_resignation.selection__hr_resignation__state__cancel
 msgid "Rejected"
-msgstr ""
+msgstr "Refusé"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_employee__resign_date
 msgid "Resign Date"
-msgstr ""
+msgstr "Date de démission"
 
 #. module: ent_hr_resignation
 #: model:ir.ui.menu,name:ent_hr_resignation.hr_resignation_menu_root
 msgid "Resignation"
-msgstr ""
+msgstr "Démission"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Resignation Details"
-msgstr ""
+msgstr "Détails de la démission"
 
 #. module: ent_hr_resignation
 #: model:ir.ui.menu,name:ent_hr_resignation.hr_resignation_menu_resignation_request
 msgid "Resignation Request"
-msgstr ""
+msgstr "Demande de démission"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__resignation_type
 msgid "Resignation Type"
-msgstr ""
+msgstr "Type de démission"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_employee__resigned
 msgid "Resigned"
-msgstr ""
+msgstr "Démissionnaire"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.view_employee_filter
 msgid "Resigned Employees"
-msgstr ""
+msgstr "Employés démissionnaires"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "Erreur de livraison SMS"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__resignation_type
 msgid ""
 "Select the type of resignation: normalresignation or fired by the company"
 msgstr ""
+"Sélectionner le type de démission : démission normale ou licenciement par la"
+" société"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Set to Draft"
-msgstr ""
+msgstr "Remettre en brouillon"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__reason
 msgid "Specify reason for leaving the company"
-msgstr ""
+msgstr "Préciser le motif de départ de la société"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__state
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #. module: ent_hr_resignation
 #. odoo-python
@@ -419,29 +423,31 @@ msgid ""
 "There is a resignation request in confirmed or approved state for this "
 "employee"
 msgstr ""
+"Il existe déjà une demande de démission confirmée ou approuvée pour cet "
+"employé"
 
 #. module: ent_hr_resignation
 #: model_terms:ir.ui.view,arch_db:ent_hr_resignation.hr_resignation_view_form
 msgid "Type"
-msgstr ""
+msgstr "Type"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messages du site web"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,help:ent_hr_resignation.field_hr_resignation__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Historique de communication du site web"
 
 #. module: ent_hr_resignation
 #. odoo-python
 #: code:addons/ent_hr_resignation/models/hr_resignation.py:0
 msgid "You cannot create request for other employees"
-msgstr ""
+msgstr "Vous ne pouvez pas créer de demande pour d’autres employés"
 
 #. module: ent_hr_resignation
 #: model:ir.model.fields,field_description:ent_hr_resignation.field_hr_resignation__read_only
 msgid "check field"
-msgstr ""
+msgstr "champ de contrôle"

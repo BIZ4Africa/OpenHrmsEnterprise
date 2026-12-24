@@ -18,7 +18,7 @@ msgstr ""
 #. module: ent_oh_employee_creation_from_user
 #: model:ir.model.fields,help:ent_oh_employee_creation_from_user.field_res_users__employee_id
 msgid "Employee-related data of the user"
-msgstr ""
+msgstr "Données de l’employé liées à l’utilisateur"
 
 #. module: ent_oh_employee_creation_from_user
 #: model:ir.model.fields,field_description:ent_oh_employee_creation_from_user.field_res_users__employee_id

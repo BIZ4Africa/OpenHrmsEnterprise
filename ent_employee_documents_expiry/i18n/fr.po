@@ -18,7 +18,7 @@ msgstr ""
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee__document_count
 msgid "# Documents"
-msgstr ""
+msgstr "# Documents"
 
 #. module: ent_employee_documents_expiry
 #. odoo-python
@@ -28,6 +28,8 @@ msgid ""
 "                           Click to Create for New Documents\n"
 "                        </p>"
 msgstr ""
+"<p class=\"oe_view_nocontent_create\"> Cliquez pour créer de nouveaux "
+"documents </p>"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model,name:ent_employee_documents_expiry.model_ir_attachment
@@ -41,103 +43,103 @@ msgstr "Pièce jointe"
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_ir_attachment__doc_attach_rel_ids
 msgid "Attachment."
-msgstr ""
+msgstr "Pièce jointe."
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_ir_attachment__attach_rel_ids
 msgid "Attachments."
-msgstr ""
+msgstr "Pièces jointes."
 
 #. module: ent_employee_documents_expiry
 #: model_terms:ir.actions.act_window,help:ent_employee_documents_expiry.hr_document_action
 msgid "Create First Document Template"
-msgstr ""
+msgstr "Créer le premier modèle de document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__create_uid
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__create_uid
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Créé par"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__create_date
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__create_date
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Créé le"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__expiry_date
 msgid "Date of expiry of documents"
-msgstr ""
+msgstr "Date d’expiration des documents"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__issue_date
 msgid "Date of issue of employee documents"
-msgstr ""
+msgstr "Date de délivrance des documents de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__before_days
 msgid "Days"
-msgstr ""
+msgstr "Jours"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__description
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.hr_employee_document_view_form
 msgid "Description"
-msgstr ""
+msgstr "Description"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__description
 msgid "Description about the document"
-msgstr ""
+msgstr "Description du document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__display_name
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__display_name
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nom affiché"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__name
 msgid "Document Name"
-msgstr ""
+msgstr "Nom du document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__name
 msgid "Document Number"
-msgstr ""
+msgstr "Numéro du document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.actions.act_window,name:ent_employee_documents_expiry.hr_document_action
 #: model:ir.ui.menu,name:ent_employee_documents_expiry.hr_document_menu
 msgid "Document Templates"
-msgstr ""
+msgstr "Modèles de document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model,name:ent_employee_documents_expiry.model_document_type
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__document_type_id
 msgid "Document Type"
-msgstr ""
+msgstr "Type de document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__document_type_id
 msgid "Document type of employee"
-msgstr ""
+msgstr "Type de document de l’employé"
 
 #. module: ent_employee_documents_expiry
 #. odoo-python
 #: code:addons/ent_employee_documents_expiry/models/hr_employee_document.py:0
 msgid "Document-%s Expired On %s"
-msgstr ""
+msgstr "Document-%s expiré le %s"
 
 #. module: ent_employee_documents_expiry
 #. odoo-python
 #: code:addons/ent_employee_documents_expiry/models/hr_employee_document.py:0
 msgid "Document-%s Expiry on %s"
-msgstr ""
+msgstr "Document-%s expire le %s"
 
 #. module: ent_employee_documents_expiry
 #. odoo-python
@@ -145,12 +147,12 @@ msgstr ""
 #: model:ir.ui.menu,name:ent_employee_documents_expiry.hr_employee_document_menu
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.view_employee_form
 msgid "Documents"
-msgstr ""
+msgstr "Documents"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model,name:ent_employee_documents_expiry.model_hr_document
 msgid "Documents Template "
-msgstr ""
+msgstr "Modèle de documents "
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model,name:ent_employee_documents_expiry.model_hr_employee
@@ -163,121 +165,121 @@ msgstr "Employé"
 #. module: ent_employee_documents_expiry
 #: model:ir.actions.server,name:ent_employee_documents_expiry.employee_data_reminder_ir_actions_server
 msgid "Employee Document Expiration"
-msgstr ""
+msgstr "Expiration des documents de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.actions.act_window,name:ent_employee_documents_expiry.document_type_action
 #: model:ir.ui.menu,name:ent_employee_documents_expiry.document_type_menu
 msgid "Employee Document Types"
-msgstr ""
+msgstr "Types de documents de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.actions.act_window,name:ent_employee_documents_expiry.hr_employee_document_action
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.hr_employee_document_view_search
 msgid "Employee Documents"
-msgstr ""
+msgstr "Documents de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__employee_ref_id
 msgid "Employee Ref"
-msgstr ""
+msgstr "Réf. employé"
 
 #. module: ent_employee_documents_expiry
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.document_type_view_form
 msgid "Employee Tags"
-msgstr ""
+msgstr "Étiquettes de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields.selection,name:ent_employee_documents_expiry.selection__hr_employee_document__notification_type__everyday
 msgid "Everyday till expiry date"
-msgstr ""
+msgstr "Tous les jours jusqu’à la date d’expiration"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__expiry_date
 msgid "Expiry Date"
-msgstr ""
+msgstr "Date d’expiration"
 
 #. module: ent_employee_documents_expiry
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.hr_employee_document_view_search
 msgid "Group By"
-msgstr ""
+msgstr "Regrouper par"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model,name:ent_employee_documents_expiry.model_hr_employee_document
 msgid "HR Employee Documents"
-msgstr ""
+msgstr "Documents des employés RH"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__before_days
 msgid "How many number of days before to get the notification email"
-msgstr ""
+msgstr "Nombre de jours avant l’envoi de l’e-mail de notification"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__id
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__id
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__issue_date
 msgid "Issue Date"
-msgstr ""
+msgstr "Date de délivrance"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__write_uid
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__write_uid
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Dernière mise à jour par"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__write_date
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__write_date
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Dernière mise à jour le"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_document_type__name
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_document_type__name
 msgid "Name of the document type"
-msgstr ""
+msgstr "Nom du type de document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_document__note
 #: model_terms:ir.ui.view,arch_db:ent_employee_documents_expiry.hr_document_view_list
 msgid "Note"
-msgstr ""
+msgstr "Note"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_document__note
 msgid "Note for document template"
-msgstr ""
+msgstr "Note pour le modèle de document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,field_description:ent_employee_documents_expiry.field_hr_employee_document__notification_type
 msgid "Notification Type"
-msgstr ""
+msgstr "Type de notification"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields.selection,name:ent_employee_documents_expiry.selection__hr_employee_document__notification_type__multi
 msgid "Notification before few days"
-msgstr ""
+msgstr "Notification quelques jours avant"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields.selection,name:ent_employee_documents_expiry.selection__hr_employee_document__notification_type__everyday_after
 msgid "Notification on and after expiry"
-msgstr ""
+msgstr "Notification à partir de la date d’expiration"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields.selection,name:ent_employee_documents_expiry.selection__hr_employee_document__notification_type__single
 msgid "Notification on expiry date"
-msgstr ""
+msgstr "Notification à la date d’expiration"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__notification_type
@@ -290,34 +292,43 @@ msgid ""
 "date and continues up to Days. If you didn't select any then you will get "
 "notification before 7 days of document expiry."
 msgstr ""
+"Notification à la date d’expiration : vous ne recevrez une notification qu’à"
+" la date d’expiration. Notification quelques jours avant : vous recevrez une"
+" notification 2 jours avant, à la date d’expiration et le nombre de jours "
+"avant. Tous les jours jusqu’à la date d’expiration : vous recevrez une "
+"notification du nombre de jours indiqué jusqu’à la date d’expiration du "
+"document. Notification à partir de la date d’expiration : vous recevrez une "
+"notification à la date d’expiration et jusqu’au nombre de jours indiqué. Si "
+"vous ne sélectionnez rien, vous recevrez une notification 7 jours avant "
+"l’expiration du document."
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee__document_count
 msgid "Number of documents of employee"
-msgstr ""
+msgstr "Nombre de documents de l’employé"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_document__attach_ids
 msgid "You can attach the copy of your document"
-msgstr ""
+msgstr "Vous pouvez joindre une copie de votre document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__doc_attachment_ids
 msgid "You can attach the copy of yourdocument"
-msgstr ""
+msgstr "Vous pouvez joindre une copie de votre document"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_document__name
 msgid "You can give your Document name here"
-msgstr ""
+msgstr "Vous pouvez saisir le nom de votre document ici"
 
 #. module: ent_employee_documents_expiry
 #: model:ir.model.fields,help:ent_employee_documents_expiry.field_hr_employee_document__name
 msgid "You can give your Document number."
-msgstr ""
+msgstr "Vous pouvez saisir le numéro de votre document."
 
 #. module: ent_employee_documents_expiry
 #. odoo-python
 #: code:addons/ent_employee_documents_expiry/models/hr_employee_document.py:0
 msgid "Your Document Is Expired."
-msgstr ""
+msgstr "Votre document est expiré."
